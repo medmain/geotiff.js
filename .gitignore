@@ -3,6 +3,6 @@ node_modules
 dist
 dist-node
 dist-browser
-dist-module
+# dist-module
 docs
 .DS_Store
